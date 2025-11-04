@@ -1,0 +1,19 @@
+[workspace]
+authors = ["Ondřej Čertík <ondrej@certik.us>"]
+channels = ["conda-forge"]
+description = "A standalone runtime for WebAssembly"
+name = "wasmtime"
+platforms = ["win-64", "osx-arm64", "linux-64"]
+version = "38.0.3"
+preview = ["pixi-build"]
+
+[dependencies]
+rust = ">=1.90.0,<1.91"
+
+[package]
+name = "wasmtime"
+version = "38.0.3"
+
+[package.build.backend]
+name = "pixi-build-rust"
+version = "==0.4.1"
